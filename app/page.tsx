@@ -94,11 +94,11 @@ export default function Home() {
               <div className="text-[var(--text-2)] mb-3">QP Group Printing Limited</div>
               <ul className="text-[var(--text-2)] space-y-1.5 text-[15px] pl-1">
                 <li> Analyzed a dataset of 1.2 million rows from internal production factory operations to detect outliers and identify root
-causes of efficiency bottlenec</li>
+causes of efficiency bottleneck.</li>
                 <li> Formulated actionable recommendations to address identified inefficiencies, supporting data-informed process
-optimization across business uni</li>
+optimization across business unit.</li>
                 <li> Developed and delivered Power BI dashboards and reports to visualize key metrics, trends, and insights, enabling
-clearer stakeholder understanding and decision-mak</li>
+clearer stakeholder understanding and decision-making.</li>
               </ul>
             </div>
 
