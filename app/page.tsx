@@ -85,14 +85,6 @@ export default function Home() {
           <div className="uppercase tracking-[0.12em] text-xs text-[var(--text-3)] mb-6">Experience</div>
 
           <div className="space-y-10">
-            <div>
-              <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
-                <div className="font-semibold text-[17px]">(Incoming) Quantitative Analyst Intern</div>
-                <div className="text-sm text-[var(--text-3)]">Sep 2026 - Oct 2026</div>
-              </div>
-              <div className="text-[var(--text-2)] mb-3">Caerus Global Management</div>
-              
-            </div>
 
             <div>
               <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
@@ -100,7 +92,14 @@ export default function Home() {
                 <div className="text-sm text-[var(--text-3)]">Jun 2026 - Aug 2026</div>
               </div>
               <div className="text-[var(--text-2)] mb-3">QP Group Printing Limited</div>
-              
+              <ul className="text-[var(--text-2)] space-y-1.5 text-[15px] pl-1">
+                <li> Analyzed a dataset of 1.2 million rows from internal production factory operations to detect outliers and identify root
+causes of efficiency bottlenec</li>
+                <li> Formulated actionable recommendations to address identified inefficiencies, supporting data-informed process
+optimization across business uni</li>
+                <li> Developed and delivered Power BI dashboards and reports to visualize key metrics, trends, and insights, enabling
+clearer stakeholder understanding and decision-mak</li>
+              </ul>
             </div>
 
 
