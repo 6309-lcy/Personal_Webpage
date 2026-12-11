@@ -2,44 +2,38 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[var(--bg)] text-[var(--text)]">
       {/* HERO */}
-      <section className="pt-20 pb-16 md:pt-28 md:pb-24 border-b border-[var(--border)]">
+      <section className="pt-24 pb-20 md:pt-32 md:pb-28 border-b border-[var(--border)]">
         <div className="mx-auto max-w-6xl px-6">
           <div className="grid md:grid-cols-12 gap-12 md:gap-16 items-center">
             <div className="md:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-2)] px-3 py-1 text-[11px] tracking-[0.1em] text-[var(--text-3)] mb-8">
-                OPEN TO ML ENGINEER &amp; DATA ANALYST ROLES
+              <div className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-2)] px-3 py-1 text-[11px] tracking-[0.12em] text-[var(--text-3)] mb-8">
+                OPEN TO DATA SCIENTIST, DATA ENGINEER & ML ENGINEER ROLES
               </div>
 
-              <h1 className="mb-6 tracking-[-0.035em] leading-none">
-                CheukYin LAM
+              <h1 className="mb-4 tracking-[-0.035em] leading-none text-[clamp(2.5rem,6vw,4rem)] font-semibold">
+                LAM Cheuk Yin<br className="hidden md:block" /> Anson
               </h1>
 
-              <div className="max-w-[620px] text-[17px] leading-relaxed text-[var(--text-2)] mb-10">
-                Year 4 student in Computer Science and Computational Finance at City University of Hong Kong.
-                I build practical machine learning tools and data systems, with a focus on time series forecasting,
-                risk analytics, and turning complex methods into reliable, usable applications.
+              <div className="max-w-[640px] text-[17px] leading-relaxed text-[var(--text-2)] mb-10">
+                Year 4 double-degree student in Computer Science and Computational Finance at City University of Hong Kong (expected graduation June 2028).
+                I turn raw, complex data into actionable insight and reliable systems — from production dashboards and semantic layers to predictive models.
               </div>
 
               <div className="flex flex-wrap gap-3">
                 <a href="#work" className="btn btn-primary text-base px-7 py-3.5">
                   View Selected Work
                 </a>
-                {/* <a 
-                  href="https://drive.google.com/drive/folders/1P1-7yb6Qk9pDmoivqNhPfTH0Eg5dSJfb" 
-                  target="_blank"
-                  className="btn btn-secondary text-base px-7 py-3.5"
-                >
-                  Proof Documents
-                </a> */}
+                <a href="#experience" className="btn btn-secondary text-base px-7 py-3.5">
+                  Experience
+                </a>
               </div>
             </div>
 
-            {/* Photo */}
             <div className="md:col-span-5">
-              <div className="relative aspect-[4/3] md:aspect-auto md:h-[420px] rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--bg-3)]">
+              <div className="relative aspect-[4/3] md:aspect-auto md:h-[440px] rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--bg-3)]">
                 <img 
                   src="cheukyin-lam.png" 
-                  alt="CheukYin LAM" 
+                  alt="LAM Cheuk Yin, Anson" 
                   className="absolute inset-0 w-full h-full object-cover"
                 />
               </div>
@@ -49,103 +43,102 @@ export default function Home() {
       </section>
 
       {/* ABOUT */}
-      <section id="about" className="py-16 md:py-24 border-b border-[var(--border)]">
+      <section id="about" className="py-20 md:py-28 border-b border-[var(--border)]">
         <div className="mx-auto max-w-4xl px-6">
-          <div className="uppercase tracking-[0.12em] text-xs text-[var(--text-3)] mb-4">About</div>
+          <div className="uppercase tracking-[0.14em] text-xs text-[var(--text-3)] mb-5">About</div>
           
-          <div className="prose prose-lg max-w-none text-[15.5px] leading-relaxed text-[var(--text-2)] space-y-6">
+          <div className="space-y-6 text-[16px] leading-relaxed text-[var(--text-2)]">
             <p>
-              I build things that work with real data. My work centers on time series forecasting, 
-              portfolio risk systems, and applied modeling, always with the goal of creating tools 
-              that are actually useful to others.
+              I enjoy turning raw, complex data into clear insights and practical tools. Whether it is cleaning multi-source factory logs, building conversational analytics agents, or training time-series models, I focus on accuracy, reproducibility, and systems that other people can actually use.
             </p>
             <p>
-              I have shipped two substantial deployed applications: a full featured portfolio risk 
-              management dashboard with Monte Carlo simulation, stress testing, and optimization, 
-              and an LSTM based stock prediction system with two trained models and live forecasting. 
-              Both are publicly accessible and actively used.
+              My current work centres on production data products: Looker dashboards, BigQuery + dbt pipelines, semantic layers, and access-controlled conversational agents for business leaders. Previously I have shipped portfolio risk systems with Monte Carlo simulation and live LSTM forecasting applications.
             </p>
             <p>
-              My background in computational finance gives me strong intuition for financial and 
-              time series data problems. I am currently developing brain inspired predictive models 
-              under the CityU Sino Grand Challenges Scholars Program, with plans to continue this 
-              as my final year project.
-            </p>
-            <p>
-              I am looking for roles as an ML Engineer or Data Analyst where I can contribute 
-              immediately and keep building production grade systems.
+              I am particularly interested in how neural networks, reinforcement learning, and structured data modelling work together, and in testing hypotheses until the output is both correct and understandable.
             </p>
           </div>
         </div>
       </section>
 
       {/* EXPERIENCE */}
-      <section id="experience" className="py-16 md:py-24 border-b border-[var(--border)]">
+      <section id="experience" className="py-20 md:py-28 border-b border-[var(--border)]">
         <div className="mx-auto max-w-4xl px-6">
-          <div className="uppercase tracking-[0.12em] text-xs text-[var(--text-3)] mb-6">Experience</div>
+          <div className="uppercase tracking-[0.14em] text-xs text-[var(--text-3)] mb-8">Experience</div>
 
-          <div className="space-y-10">
-
+          <div className="space-y-12">
             <div>
               <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
-                <div className="font-semibold text-[17px]">IT Intern (Data Analyst)</div>
-                <div className="text-sm text-[var(--text-3)]">Jun 2026 - Aug 2026</div>
+                <div className="font-semibold text-[17px]">Data Analytic Engineering Intern</div>
+                <div className="text-sm text-[var(--text-3)]">Current</div>
               </div>
-              <div className="text-[var(--text-2)] mb-3">QP Group Printing Limited</div>
-              <ul className="text-[var(--text-2)] space-y-1.5 text-[15px] pl-1">
-                <li> Analyzed a dataset of 1.2 million rows from internal production factory operations to detect outliers and identify root
-causes of efficiency bottleneck.</li>
-                <li> Formulated actionable recommendations to address identified inefficiencies, supporting data-informed process
-optimization across business unit.</li>
-                <li> Developed and delivered Power BI dashboards and reports to visualize key metrics, trends, and insights, enabling
-clearer stakeholder understanding and decision-making.</li>
+              <div className="text-[var(--text-2)] mb-3">Cartier (Richemont Group)</div>
+              <ul className="text-[var(--text-2)] space-y-2 text-[15px] pl-1 list-disc list-inside">
+                <li>Maintain, improve, and create data products, primarily Looker dashboards serving different business functions.</li>
+                <li>Build a conversational analytics agent for managers and team heads, prioritising accuracy; SQL on BigQuery with star schema, dbt models, semantic layers, and user access control.</li>
+                <li>Use Monte Carlo to monitor dashboard health daily; document calculation logic and dbt pipelines (GitLab).</li>
+                <li>Develop regional data products following a Hub (Headquarters) and Spoke model.</li>
               </ul>
             </div>
 
+            <div>
+              <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
+                <div className="font-semibold text-[17px]">Data Analyst Intern</div>
+                <div className="text-sm text-[var(--text-3)]">Past</div>
+              </div>
+              <div className="text-[var(--text-2)] mb-3">QP Group Printing Ltd</div>
+              <ul className="text-[var(--text-2)] space-y-2 text-[15px] pl-1 list-disc list-inside">
+                <li>Extracted and cleaned a 1.2 million-row, 62-column factory log from MRP, ERP, e-commerce and WMS sources; checked completeness, consistency and outliers across production functions, machines, product types, steps and shifts.</li>
+                <li>Defined transformation steps that kept a single source of truth; profiled subgroups and correlations in Jupyter to locate efficiency bottlenecks and wrote labour and machine-capacity recommendations.</li>
+                <li>Wrote consistent funnel timing metrics on the company web-sales platform (registration to first order) by store type and cohort.</li>
+                <li>Built Power BI dashboards and a reusable notebook for production metrics, exception cases and rerun rules; used Git, Jira and Confluence in an Agile workflow.</li>
+              </ul>
+            </div>
 
-            
-            {/* Sportopia */}
             <div>
               <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
                 <div className="font-semibold text-[17px]">Data Analyst Intern</div>
                 <div className="text-sm text-[var(--text-3)]">Aug 2025 – Nov 2025</div>
               </div>
               <div className="text-[var(--text-2)] mb-3">Sportopia Ltd · Hong Kong</div>
-              <ul className="text-[var(--text-2)] space-y-1.5 text-[15px] pl-1">
-                <li>Optimized data retrieval efficiency by 50 percent, significantly improving speed and reliability of business operations.</li>
+              <ul className="text-[var(--text-2)] space-y-2 text-[15px] pl-1 list-disc list-inside">
+                <li>Optimised data retrieval efficiency by 50%, improving speed and reliability of business operations.</li>
                 <li>Maintained data integrity across three databases through integration and quality assurance.</li>
-                <li>Designed and implemented automated document generation pipelines using Lark, reducing manual workload for client facing quotations and product catalogs.</li>
-              </ul>
-            </div>
-
-            {/* JPM */}
-            <div>
-              <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
-                <div className="font-semibold text-[17px]">Quantitative Researcher Virtual Experience Program</div>
-                <div className="text-sm text-[var(--text-3)]">Aug 2025</div>
-              </div>
-              <div className="text-[var(--text-2)] mb-3">JPMorgan Chase &amp; Co.</div>
-              <ul className="text-[var(--text-2)] space-y-1.5 text-[15px] pl-1">
-                <li>Analyzed loan portfolios to estimate customer default probability and identified key risk factors.</li>
-                <li>Developed a Random Forest model to predict potential loan defaults.</li>
-                <li>Applied statistical and machine learning techniques to real credit risk data.</li>
+                <li>Designed and implemented automated document generation pipelines using Lark, reducing manual workload for client-facing quotations and product catalogs.</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
+      {/* RESEARCH */}
+      <section id="research" className="py-20 md:py-28 border-b border-[var(--border)] bg-[var(--bg-2)]">
+        <div className="mx-auto max-w-4xl px-6">
+          <div className="uppercase tracking-[0.14em] text-xs text-[var(--text-3)] mb-5">Research</div>
+          <h2 className="text-2xl tracking-[-0.02em] mb-6">China Mobile Conversational Project</h2>
+          <p className="text-[var(--text-2)] leading-relaxed mb-4">
+            CityU laboratory collaboration focused on building systematic cross-border data compliance capabilities for China Mobile’s overseas products. Covered Asia-Pacific, Europe, Middle East & Africa, Australia, the Americas, and Belt and Road countries.
+          </p>
+          <ul className="text-[var(--text-2)] space-y-2 text-[15px] list-disc list-inside">
+            <li>Collected country-specific laws, acts, and real cases across business and privacy domains.</li>
+            <li>Built a Postgres knowledge base with two-level data entry: raw law documents (level 1) and chunked segments (level 2).</li>
+            <li>Implemented retrieval using Reciprocal Rank Fusion for the RAG pipeline.</li>
+          </ul>
+        </div>
+      </section>
+
       {/* SELECTED WORK */}
-      <section id="work" className="py-16 md:py-24 border-b border-[var(--border)] bg-[var(--bg-2)]">
+      <section id="work" className="py-20 md:py-28 border-b border-[var(--border)]">
         <div className="mx-auto max-w-6xl px-6">
-          <div className="flex items-end justify-between mb-10">
+          <div className="flex items-end justify-between mb-12">
             <div>
-              <div className="uppercase tracking-[0.12em] text-xs text-[var(--text-3)] mb-2">Selected Work</div>
+              <div className="uppercase tracking-[0.14em] text-xs text-[var(--text-3)] mb-2">Selected Work</div>
               <h2 className="tracking-[-0.02em]">Things I have built and shipped</h2>
             </div>
             <a 
               href="https://github.com/6309-lcy" 
               target="_blank"
+              rel="noopener noreferrer"
               className="hidden md:block text-sm text-[var(--text-2)] hover:text-[var(--text)] underline underline-offset-4"
             >
               All projects on GitHub
@@ -153,7 +146,6 @@ clearer stakeholder understanding and decision-making.</li>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            {/* Portfolio Risk Dashboard */}
             <div className="group card p-7 md:p-8 flex flex-col">
               <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4">
@@ -164,8 +156,7 @@ clearer stakeholder understanding and decision-making.</li>
                 <h3 className="text-2xl tracking-[-0.015em] mb-3">Portfolio Management and Risk Dashboard</h3>
                 
                 <p className="text-[var(--text-2)] mb-6 leading-relaxed">
-                  Full featured web application for portfolio construction, real time risk analytics, 
-                  Monte Carlo simulation, historical stress testing, and Modern Portfolio Theory optimization.
+                  Full-featured web application for portfolio construction, real-time risk analytics, Monte Carlo simulation, historical stress testing, and Modern Portfolio Theory optimisation.
                 </p>
 
                 <div className="flex flex-wrap gap-2 mb-6 text-xs">
@@ -181,6 +172,7 @@ clearer stakeholder understanding and decision-making.</li>
                 <a 
                   href="https://portfoliomanagementandriskdashbroadapplication-wqbbck77j8sms65.streamlit.app/" 
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-primary flex-1 justify-center"
                 >
                   Open Live Demo
@@ -188,14 +180,14 @@ clearer stakeholder understanding and decision-making.</li>
                 <a 
                   href="https://github.com/6309-lcy/Portfolio_Management_and_Risk_dashbroad_Application" 
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-secondary flex-1 justify-center"
                 >
-                  View on GitHub
+                  GitHub
                 </a>
               </div>
             </div>
 
-            {/* LSTM Stock Predictor */}
             <div className="group card p-7 md:p-8 flex flex-col">
               <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4">
@@ -205,8 +197,7 @@ clearer stakeholder understanding and decision-making.</li>
                 <h3 className="text-2xl tracking-[-0.015em] mb-3">Stock Prediction with LSTM</h3>
                 
                 <p className="text-[var(--text-2)] mb-6 leading-relaxed">
-                  Two production LSTM models (StandardScaler vs MinMaxScaler) for stock price forecasting. 
-                  Interactive interface with historical predictions, moving averages, and 7 day forward forecasts.
+                  Two production LSTM models (StandardScaler vs MinMaxScaler) for stock price forecasting. Interactive interface with historical predictions, moving averages, and 7-day forward forecasts.
                 </p>
 
                 <div className="flex flex-wrap gap-2 mb-6 text-xs">
@@ -221,6 +212,7 @@ clearer stakeholder understanding and decision-making.</li>
                 <a 
                   href="https://stock-prediction-by-lstm-ntqvmpntpsyeqvtoqy6uud.streamlit.app" 
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-primary flex-1 justify-center"
                 >
                   Open Live Demo
@@ -228,7 +220,56 @@ clearer stakeholder understanding and decision-making.</li>
                 <a 
                   href="https://github.com/6309-lcy/Stock-Prediction-by-LSTM" 
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-secondary flex-1 justify-center"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+
+            <div className="group card p-7 md:p-8 flex flex-col">
+              <div className="flex-1">
+                <h3 className="text-2xl tracking-[-0.015em] mb-3">GMC Momentum Strategy</h3>
+                <p className="text-[var(--text-2)] mb-6 leading-relaxed">
+                  Chronologically validated stocks-only long/short portfolio research for the Citi Global Markets Challenge. Reproducible code, frozen weights, and visual performance results.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6 text-xs">
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Jupyter</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Python</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Quant Research</span>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-[var(--border)]">
+                <a 
+                  href="https://github.com/6309-lcy/gmc-momentum-strategy" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary w-full justify-center"
+                >
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+            <div className="group card p-7 md:p-8 flex flex-col">
+              <div className="flex-1">
+                <h3 className="text-2xl tracking-[-0.015em] mb-3">Crypto Market Research</h3>
+                <p className="text-[var(--text-2)] mb-6 leading-relaxed">
+                  Python research on crypto funding rates, order-book liquidity, DEX fragmentation, and ghost liquidity. Includes results and reproducible notebooks.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6 text-xs">
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Python</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Crypto</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Research</span>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-[var(--border)]">
+                <a 
+                  href="https://github.com/6309-lcy/crypto-market-research" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary w-full justify-center"
                 >
                   View on GitHub
                 </a>
@@ -238,95 +279,17 @@ clearer stakeholder understanding and decision-making.</li>
         </div>
       </section>
 
-      {/* ADDITIONAL PROJECTS AND REPORTS */}
-      <section className="py-16 md:py-24 border-b border-[var(--border)]">
-        <div className="mx-auto max-w-4xl px-6">
-          <div className="uppercase tracking-[0.12em] text-xs text-[var(--text-3)] mb-6">Additional Work</div>
-          <h2 className="mb-8 tracking-[-0.015em]">Reports and competitions</h2>
-
-          <div className="space-y-6 text-[15px]">
-            {/* VWAP */}
-            <div className="p-6 rounded-xl border border-[var(--border)]">
-              <div className="font-medium mb-1">VWAP Algorithm Performance Analysis</div>
-              <div className="text-[var(--text-2)] mb-3">Self directed research report on a static VWAP execution algorithm designed for trading one million shares per day. Includes slippage analysis and performance evaluation across different market conditions.</div>
-              <a 
-                href="https://drive.google.com/file/d/1_A9DqwKTHKuVEsjyHu3AWwpzkG8YL5O-/view?usp=sharing" 
-                target="_blank"
-                className="verified hover:border-[var(--text-2)]"
-              >
-                View PDF Report
-              </a>
-            </div>
-
-            {/* Citi Global Markets Challenge / FMMA */}
-            <div className="p-6 rounded-xl border border-[var(--border)]">
-              <div className="font-medium mb-1">Citi Global Markets Challenge 2026</div>
-              <div className="text-[var(--text-2)] mb-3">
-                Developed a macro data driven long short equity strategy that exploits short term market mispricing around geopolitical sanction events. 
-                Used the 2022 Russia Ukraine sanctions as a historical analog to model potential impacts in other regions. 
-                Backtested performance significantly outperformed the benchmark with strong risk adjusted returns.
-              </div>
-              <a 
-                href="https://drive.google.com/file/d/1xgAIWdhz-PPBRttPeocMY9UhNgJ1SZ8J/view?usp=sharing" 
-                target="_blank"
-                className="verified hover:border-[var(--text-2)]"
-          
-              >
-                View PDF Report
-              </a>
-            </div>
-
-            <div className="p-6 rounded-xl border border-[var(--border)]">
-              <div className="font-medium mb-1">KCC Elite Development Programme: Li Ning Report</div>
-              <div className="text-[var(--text-2)] mb-3">
-                Report from the KCC Elite Development Programme. Developed a five year strategic expansion plan for Li Ning Co. Ltd covering domestic consolidation and international market entry. Advanced to the final round held in Malaysia.
-              </div>
-              <a 
-                href="https://drive.google.com/file/d/1j8fAT-oti7QaWGr0pSFz5VMUA-7ZrjZW/view?usp=sharing" 
-                target="_blank"
-                className="verified hover:border-[var(--text-2)]"
-              >
-                 View PDF Report
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* PROOF DOCUMENTS (PDFs only, no CV) */}
-      {/* <section id="proof" className="py-16 md:py-24">
-        <div className="mx-auto max-w-4xl px-6">
-          <div className="uppercase tracking-[0.12em] text-xs text-[var(--text-3)] mb-4">Proof</div>
-          <h2 className="mb-8 tracking-[-0.015em]">Supporting documents</h2>
-
-          <div className="space-y-3 text-[15px]">
-            <a 
-              href="https://drive.google.com/file/d/1_XEpV3CZGAJZKn0z2jpViPipht5eJYlo/view?usp=sharing" 
-              target="_blank"
-              className="flex items-center justify-between gap-4 p-5 rounded-xl border border-[var(--border)] hover:bg-[var(--bg-2)] transition-colors group"
-            >
-              <div>
-                <div className="font-medium">CityU Grand Challenges Research Proposal</div>
-                <div className="text-xs text-[var(--text-3)] mt-0.5">Predictive Coding Model for Motion Parallax Depth Perception</div>
-              </div>
-              <div className="verified group-hover:border-[var(--text-2)]">PDF</div>
-            </a>
-          </div>
-
-          
-        </div>
-      </section> */}
-
-      {/* FOOTER / CONTACT */}
-      <footer className="border-t border-[var(--border)] py-12 text-sm">
-        <div className="mx-auto max-w-6xl px-6 flex flex-col md:flex-row md:items-center justify-between gap-y-4 text-[var(--text-2)]">
+      {/* FOOTER */}
+      <footer className="border-t border-[var(--border)] py-14 text-sm">
+        <div className="mx-auto max-w-6xl px-6 flex flex-col md:flex-row md:items-center justify-between gap-y-6 text-[var(--text-2)]">
           <div>
-            CheukYin LAM · City University of Hong Kong · Class of 2028
+            LAM Cheuk Yin, Anson · City University of Hong Kong · Class of 2028
           </div>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap gap-6">
             <a href="mailto:lcy20050603@gmail.com" className="hover:text-[var(--text)]">Email</a>
-            <a href="https://github.com/6309-lcy" target="_blank" className="hover:text-[var(--text)]">GitHub</a>
-            <a href="https://linkedin.com/in/cheuk-yin-lam-374b83337" target="_blank" className="hover:text-[var(--text)]">LinkedIn</a>
+            <a href="tel:+85251125796" className="hover:text-[var(--text)]">+852 5112 5796</a>
+            <a href="https://github.com/6309-lcy" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--text)]">GitHub</a>
+            <a href="https://linkedin.com/in/cheuk-yin-lam-374b83337" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--text)]">LinkedIn</a>
           </div>
         </div>
       </footer>
