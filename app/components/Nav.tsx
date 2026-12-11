@@ -8,7 +8,7 @@ export default function Nav() {
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);
     if (el) {
-      const offset = 70;
+      const offset = 72;
       const bodyRect = document.body.getBoundingClientRect().top;
       const elementPosition = el.getBoundingClientRect().top;
       const offsetPosition = elementPosition - bodyRect - offset;
@@ -23,13 +23,13 @@ export default function Nav() {
           href="#" 
           className="font-semibold tracking-[-0.02em] text-[15px] hover:text-[var(--accent)] transition-colors"
         >
-          CheukYin LAM
+          Anson LAM
         </a>
 
-        <div className="flex items-center gap-8 text-sm">
+        <div className="flex items-center gap-6 md:gap-8 text-sm">
           <button 
             onClick={() => scrollTo('about')}
-            className="text-[var(--text-2)] hover:text-[var(--text)] transition-colors hidden md:block"
+            className="text-[var(--text-2)] hover:text-[var(--text)] transition-colors hidden sm:block"
           >
             About
           </button>
@@ -40,16 +40,16 @@ export default function Nav() {
             Experience
           </button>
           <button 
+            onClick={() => scrollTo('research')}
+            className="text-[var(--text-2)] hover:text-[var(--text)] transition-colors hidden md:block"
+          >
+            Research
+          </button>
+          <button 
             onClick={() => scrollTo('work')}
             className="text-[var(--text-2)] hover:text-[var(--text)] transition-colors"
           >
             Work
-          </button>
-          <button 
-            onClick={() => scrollTo('proof')}
-            className="text-[var(--text-2)] hover:text-[var(--text)] transition-colors hidden md:block"
-          >
-            Proof
           </button>
 
           <button
