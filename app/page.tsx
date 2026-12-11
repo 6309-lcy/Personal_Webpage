@@ -69,15 +69,15 @@ export default function Home() {
           <div className="space-y-12">
             <div>
               <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-x-4 gap-y-1 mb-2">
-                <div className="font-semibold text-[17px]">Data Analytic Engineering Intern</div>
+                <div className="font-semibold text-[17px]">Data Analytics Engineering Intern</div>
                 <div className="text-sm text-[var(--text-3)]">Current</div>
               </div>
               <div className="text-[var(--text-2)] mb-3">Cartier (Richemont Group)</div>
               <ul className="text-[var(--text-2)] space-y-2 text-[15px] pl-1 list-disc list-inside">
-                <li>Maintain, improve, and create data products, primarily Looker dashboards serving different business functions.</li>
-                <li>Build a conversational analytics agent for managers and team heads, prioritising accuracy; SQL on BigQuery with star schema, dbt models, semantic layers, and user access control.</li>
-                <li>Use Monte Carlo to monitor dashboard health daily; document calculation logic and dbt pipelines (GitLab).</li>
-                <li>Develop regional data products following a Hub (Headquarters) and Spoke model.</li>
+                <li>Maintain and enhance Looker dashboards for multiple business functions, ensuring accuracy and usability for regional stakeholders.</li>
+                <li>Develop a conversational analytics agent for managers and team leads, prioritising accuracy through BigQuery (star schema), dbt models, semantic layers, and role-based access control.</li>
+                <li>Monitor dashboard health daily with Monte Carlo; document calculation logic and dbt pipelines in GitLab for reproducibility.</li>
+                <li>Build regional data products using a Hub-and-Spoke model in collaboration with headquarters.</li>
               </ul>
             </div>
 
@@ -88,10 +88,10 @@ export default function Home() {
               </div>
               <div className="text-[var(--text-2)] mb-3">QP Group Printing Ltd</div>
               <ul className="text-[var(--text-2)] space-y-2 text-[15px] pl-1 list-disc list-inside">
-                <li>Extracted and cleaned a 1.2 million-row, 62-column factory log from MRP, ERP, e-commerce and WMS sources; checked completeness, consistency and outliers across production functions, machines, product types, steps and shifts.</li>
-                <li>Defined transformation steps that kept a single source of truth; profiled subgroups and correlations in Jupyter to locate efficiency bottlenecks and wrote labour and machine-capacity recommendations.</li>
-                <li>Wrote consistent funnel timing metrics on the company web-sales platform (registration to first order) by store type and cohort.</li>
-                <li>Built Power BI dashboards and a reusable notebook for production metrics, exception cases and rerun rules; used Git, Jira and Confluence in an Agile workflow.</li>
+                <li>Extracted and cleaned a 1.2 million-row, 62-column factory log from MRP, ERP, e-commerce, and WMS systems; validated completeness, consistency, and outliers across production functions, machines, product types, steps, and shifts.</li>
+                <li>Established transformation rules for a single source of truth; profiled subgroups and correlations in Jupyter to identify efficiency bottlenecks and deliver labour and machine-capacity recommendations.</li>
+                <li>Defined consistent funnel timing metrics (registration to first order) on the company web-sales platform, segmented by store type and cohort.</li>
+                <li>Built Power BI dashboards and a reusable notebook for production metrics, exception handling, and rerun rules; collaborated via Git, Jira, and Confluence in an Agile workflow.</li>
               </ul>
             </div>
 
@@ -102,9 +102,9 @@ export default function Home() {
               </div>
               <div className="text-[var(--text-2)] mb-3">Sportopia Ltd · Hong Kong</div>
               <ul className="text-[var(--text-2)] space-y-2 text-[15px] pl-1 list-disc list-inside">
-                <li>Optimised data retrieval efficiency by 50%, improving speed and reliability of business operations.</li>
-                <li>Maintained data integrity across three databases through integration and quality assurance.</li>
-                <li>Designed and implemented automated document generation pipelines using Lark, reducing manual workload for client-facing quotations and product catalogs.</li>
+                <li>Improved data retrieval efficiency by 50%, increasing speed and reliability of core business operations.</li>
+                <li>Maintained data integrity across three databases through integration and quality checks.</li>
+                <li>Designed and deployed automated document generation pipelines with Lark, reducing manual effort for client-facing quotations and product catalogs.</li>
               </ul>
             </div>
           </div>
