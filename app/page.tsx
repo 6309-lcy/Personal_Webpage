@@ -230,6 +230,31 @@ export default function Home() {
 
             <div className="group card p-7 md:p-8 flex flex-col">
               <div className="flex-1">
+                <h3 className="text-2xl tracking-[-0.015em] mb-3">CS4487: AI-Edited Image Localization</h3>
+                <p className="text-[var(--text-2)] mb-6 leading-relaxed">
+                  Binary semantic segmentation of AI-edited regions in RGB images using SegFormer-B1. Two Kaggle submission pipelines with native-resolution training, low-LR fine-tuning, and flip TTA; public score improved from 0.891 to 0.910.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6 text-xs">
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">PyTorch</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">SegFormer</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Semantic Segmentation</span>
+                  <span className="px-3 py-1 rounded bg-[var(--bg-3)] text-[var(--text-2)]">Kaggle</span>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-[var(--border)]">
+                <a 
+                  href="https://github.com/6309-lcy/cs4487-ai-edit-localization" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary w-full justify-center"
+                >
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+            <div className="group card p-7 md:p-8 flex flex-col">
+              <div className="flex-1">
                 <h3 className="text-2xl tracking-[-0.015em] mb-3">GMC Momentum Strategy</h3>
                 <p className="text-[var(--text-2)] mb-6 leading-relaxed">
                   Chronologically validated stocks-only long/short portfolio research for the Citi Global Markets Challenge. Reproducible code, frozen weights, and visual performance results.
