@@ -5,8 +5,8 @@ import Nav from "./components/Nav";
 import LenisProvider from "./components/LenisProvider";
 
 export const metadata: Metadata = {
-  title: "LAM Cheuk Yin, Anson",
-  description: "Data & ML Engineer | Computer Science and Computational Finance at City University of Hong Kong. Building practical data products, dashboards, and predictive systems.",
+  title: "Anson Lam (Cheuk Yin) | Data and quantitative research",
+  description: "I study Computer Science and Computational Finance at City University of Hong Kong. My projects explore how large orders trade, how portfolios behave and how to measure risk.",
   icons: {
     icon: "/favicon.ico",
   },
