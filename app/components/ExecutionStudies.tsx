@@ -1,9 +1,9 @@
 const studies = [
   {
     title: "Adaptive VWAP execution",
-    question: "Can a buyer stay closer to the market’s average price by adjusting the schedule as trades come in?",
-    result: "I tested four ways to spread a purchase across the day. When I adjusted the schedule as trading unfolded, the average absolute gap from the market’s volume-weighted average price (VWAP) fell by 15.5% compared with a fixed schedule.",
-    label: "Compare the four schedules",
+    finding: "The adaptive schedule reduced average tracking error by 15.5%.",
+    result: "I compared four ways to schedule purchases against the market’s volume-weighted average price (VWAP). The average absolute gap was 6.11 basis points with a fixed schedule and 5.16 when the schedule adjusted to trading volume throughout the day.",
+    label: "Compare execution schedules",
     columns: ["Schedule", "Mean absolute error", "RMS error"],
     rows: [
       ["Equal time", "8.35", "14.55"],
@@ -11,14 +11,14 @@ const studies = [
       ["Rolling", "5.40", "11.68"],
       ["Adaptive", "5.16", "13.82"],
     ],
-    caption: "Absolute and root mean square (RMS) errors in basis points. One basis point is 0.01%.",
-    takeaway: "The adaptive schedule was closest on average. The rolling schedule, based on the previous 20 trading days, did better when I gave larger misses more weight. This comparison assumes orders could fill at the estimated price for each minute.",
+    caption: "Tracking errors in basis points. One basis point equals 0.01%. RMS stands for root mean square.",
+    takeaway: "The adaptive schedule had the lowest average absolute error. The rolling schedule, based on the previous 20 trading days, had the lowest root mean square error, a measure that gives greater weight to large deviations. Both estimates assume trades could be completed at the price estimated for each minute.",
   },
   {
     title: "Market impact modelling",
-    question: "How large can an order get before it becomes hard to finish by the closing bell?",
-    result: "I limited each simulated purchase to 10% of the shares traded that minute. When I doubled the order from 5% to 10% of typical daily volume, the share of orders completed by the close fell from 96.5% to 24.4%.",
-    label: "See the effect of order size",
+    finding: "Doubling the order size reduced the completion rate from 96.5% to 24.4%.",
+    result: "In a simulation, I increased the order size from 5% to 10% of typical daily volume while limiting purchases to 10% of the shares traded each minute. I measured the proportion of orders completed in full by the close.",
+    label: "View results by order size",
     columns: ["Order size", "Impact (bp)", "Completed"],
     rows: [
       ["0.25%", "1.78", "100%"],
@@ -27,8 +27,8 @@ const studies = [
       ["5%", "7.75", "96.47%"],
       ["10%", "9.69", "24.37%"],
     ],
-    caption: "Order size is a share of the previous 20 trading days’ median volume. Impact is the estimated cost on filled shares in basis points (bp).",
-    takeaway: "I tested 45 combinations of order size, spread and market impact. The table shows one set of assumptions. I used historical volumes to simulate fills and a square-root model to estimate how much the trades might move prices.",
+    caption: "Order size is measured against median daily volume over the previous 20 trading days. Impact is the estimated cost on executed shares in basis points (bp).",
+    takeaway: "I tested 45 combinations of order size, spread and market impact. The table shows one set of assumptions. Historical volumes determined how many shares could trade each minute. A square-root model estimated the resulting price impact.",
   },
 ];
 
@@ -36,7 +36,7 @@ export default function ExecutionStudies() {
   return studies.map((study) => (
     <article key={study.title} className="card p-7 md:p-8 flex flex-col min-w-0 self-start w-full">
       <h3 className="text-2xl tracking-[-0.015em] mb-3">{study.title}</h3>
-      <p className="font-medium leading-relaxed mb-3">{study.question}</p>
+      <p className="font-medium leading-relaxed mb-3">{study.finding}</p>
       <p className="text-[var(--text-2)] leading-relaxed mb-5">{study.result}</p>
       <details className="border-t border-[var(--border)] pt-4">
         <summary className="cursor-pointer text-sm font-semibold hover:underline underline-offset-4">
